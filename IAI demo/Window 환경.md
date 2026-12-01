@@ -2,6 +2,7 @@
 ## ▶️ VulnCheck Docker hub
 - https://hub.docker.com/u/vulncheck
 - Docker compose를 실행하면 Image를 위 Docker hub에서 다운로드 함
+- (예) image: vulncheck/roller:vcai.6.1.5.1f8c26.591f4a671963.v 라고 yml 파일에 명시되어 있을 경우, docker pull vulncheck/roller:vcai......이 자동 실행되어 Image를 다운로드 함
   
 ### 1. WSL (Window Subsystem for Linux) 설치
 - Powershell 관리자 권한 실행
