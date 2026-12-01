@@ -1,5 +1,8 @@
 # Window OS에서 IAI 환경 구성
-
+## ▶️ VulnCheck Docker hub
+- https://hub.docker.com/u/vulncheck
+- Docker compose를 실행하면 Image를 위 Docker hub에서 다운로드 함
+  
 ### 1. WSL (Window Subsystem for Linux) 설치
 - Powershell 관리자 권한 실행
 - wsl --install
